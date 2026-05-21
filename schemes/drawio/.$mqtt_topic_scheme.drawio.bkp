@@ -1,0 +1,205 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.0.4 Chrome/128.0.6613.186 Electron/32.2.5 Safari/537.36" version="26.0.4">
+  <diagram name="Page-1" id="5xXERUztj9lhNYIiZtQh">
+    <mxGraphModel dx="918" dy="1803" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Okn3Y6EVXRigeKBQ6O_a-1" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" parent="1" vertex="1">
+          <mxGeometry x="200" y="50" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Okn3Y6EVXRigeKBQ6O_a-2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" parent="1" vertex="1">
+          <mxGeometry x="360" y="-40" width="120" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="Okn3Y6EVXRigeKBQ6O_a-3" value="/box/sensor" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=3" parent="1" vertex="1">
+          <mxGeometry x="360" y="-60" width="120" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="Okn3Y6EVXRigeKBQ6O_a-5" value="/config" style="rounded=0;whiteSpace=wrap;html=1;align=left;fontStyle=3;spacingLeft=5;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="370" y="150" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Okn3Y6EVXRigeKBQ6O_a-6" value="Sensor BOX" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="200" y="50" width="120" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="Okn3Y6EVXRigeKBQ6O_a-7" value="10.10.1.3" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=2;fontSize=10;" parent="1" vertex="1">
+          <mxGeometry x="200" y="70" width="120" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="Okn3Y6EVXRigeKBQ6O_a-8" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" parent="1" vertex="1">
+          <mxGeometry x="200" y="402.5" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Okn3Y6EVXRigeKBQ6O_a-9" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" parent="1" vertex="1">
+          <mxGeometry x="360" y="286.5" width="120" height="310" as="geometry" />
+        </mxCell>
+        <mxCell id="Okn3Y6EVXRigeKBQ6O_a-10" value="/box/control" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=3" parent="1" vertex="1">
+          <mxGeometry x="360" y="266.5" width="120" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="Okn3Y6EVXRigeKBQ6O_a-11" value="/relay" style="rounded=0;whiteSpace=wrap;html=1;align=left;fontStyle=3;spacingLeft=5;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="370" y="486.5" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Okn3Y6EVXRigeKBQ6O_a-12" value="Control BOX" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="200" y="402.5" width="120" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="Okn3Y6EVXRigeKBQ6O_a-13" value="10.10.1.2" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=2;fontSize=10;" parent="1" vertex="1">
+          <mxGeometry x="200" y="422.5" width="120" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="Okn3Y6EVXRigeKBQ6O_a-14" value="/pyro" style="rounded=0;whiteSpace=wrap;html=1;align=left;fontStyle=3;spacingLeft=5;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="370" y="522.5" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Okn3Y6EVXRigeKBQ6O_a-15" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="950" y="291.5" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Okn3Y6EVXRigeKBQ6O_a-16" value="TWR2" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="950" y="291.5" width="120" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="Okn3Y6EVXRigeKBQ6O_a-17" value="10.10.4.1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=2;fontSize=10;" parent="1" vertex="1">
+          <mxGeometry x="950" y="311.5" width="120" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="Okn3Y6EVXRigeKBQ6O_a-18" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" parent="1" vertex="1">
+          <mxGeometry x="1110" y="286.5" width="120" height="133.5" as="geometry" />
+        </mxCell>
+        <mxCell id="Okn3Y6EVXRigeKBQ6O_a-19" value="/rocket/twr2" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=3" parent="1" vertex="1">
+          <mxGeometry x="1110" y="266.5" width="120" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="Okn3Y6EVXRigeKBQ6O_a-20" value="/commands" style="rounded=0;whiteSpace=wrap;html=1;align=left;fontStyle=3;spacingLeft=5;fillColor=#B6B6B6;fontColor=#333333;strokeColor=#666666;" parent="1" vertex="1">
+          <mxGeometry x="1120" y="380" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Okn3Y6EVXRigeKBQ6O_a-22" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="950" y="24.5" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Okn3Y6EVXRigeKBQ6O_a-23" value="Servo controller 1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="950" y="24.5" width="120" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="Okn3Y6EVXRigeKBQ6O_a-24" value="10.10.2.1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=2;fontSize=10;" parent="1" vertex="1">
+          <mxGeometry x="950" y="44.5" width="120" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="Okn3Y6EVXRigeKBQ6O_a-25" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" parent="1" vertex="1">
+          <mxGeometry x="1120" y="59.5" width="120" height="160.5" as="geometry" />
+        </mxCell>
+        <mxCell id="Okn3Y6EVXRigeKBQ6O_a-26" value="/device/servo-controler-&amp;lt;nr&amp;gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=3" parent="1" vertex="1">
+          <mxGeometry x="1120" y="39.5" width="180" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="Okn3Y6EVXRigeKBQ6O_a-27" value="/log" style="rounded=0;whiteSpace=wrap;html=1;align=left;fontStyle=3;spacingLeft=5;fillColor=#B6B6B6;fontColor=#333333;strokeColor=#666666;" parent="1" vertex="1">
+          <mxGeometry x="1130" y="175" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Okn3Y6EVXRigeKBQ6O_a-34" value="/sequence" style="rounded=0;whiteSpace=wrap;html=1;align=left;fontStyle=3;spacingLeft=5;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="370" y="558.5" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ek11TIYo9zJ5LyfR9Jh_-1" value="/reset" style="rounded=0;whiteSpace=wrap;html=1;align=left;fontStyle=3;spacingLeft=5;fillColor=#B6B6B6;fontColor=#333333;strokeColor=#666666;" parent="1" vertex="1">
+          <mxGeometry x="370" y="-35" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ek11TIYo9zJ5LyfR9Jh_-2" value="/status" style="rounded=0;whiteSpace=wrap;html=1;align=left;fontStyle=3;spacingLeft=5;fillColor=#B6B6B6;fontColor=#333333;strokeColor=#666666;" parent="1" vertex="1">
+          <mxGeometry x="370" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ek11TIYo9zJ5LyfR9Jh_-3" value="/ping" style="rounded=0;whiteSpace=wrap;html=1;align=left;fontStyle=3;spacingLeft=5;fillColor=#B6B6B6;fontColor=#333333;strokeColor=#666666;" parent="1" vertex="1">
+          <mxGeometry x="370" y="70" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ek11TIYo9zJ5LyfR9Jh_-4" value="/buzz" style="rounded=0;whiteSpace=wrap;html=1;align=left;fontStyle=3;spacingLeft=5;fillColor=#B6B6B6;fontColor=#333333;strokeColor=#666666;" parent="1" vertex="1">
+          <mxGeometry x="370" y="35" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ek11TIYo9zJ5LyfR9Jh_-8" value="/reset" style="rounded=0;whiteSpace=wrap;html=1;align=left;fontStyle=3;spacingLeft=5;fillColor=#B6B6B6;fontColor=#333333;strokeColor=#666666;" parent="1" vertex="1">
+          <mxGeometry x="370" y="298" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ek11TIYo9zJ5LyfR9Jh_-9" value="/status" style="rounded=0;whiteSpace=wrap;html=1;align=left;fontStyle=3;spacingLeft=5;fillColor=#B6B6B6;fontColor=#333333;strokeColor=#666666;" parent="1" vertex="1">
+          <mxGeometry x="370" y="333" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ek11TIYo9zJ5LyfR9Jh_-10" value="/ping" style="rounded=0;whiteSpace=wrap;html=1;align=left;fontStyle=3;spacingLeft=5;fillColor=#B6B6B6;fontColor=#333333;strokeColor=#666666;" parent="1" vertex="1">
+          <mxGeometry x="370" y="403" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ek11TIYo9zJ5LyfR9Jh_-11" value="/buzz" style="rounded=0;whiteSpace=wrap;html=1;align=left;fontStyle=3;spacingLeft=5;fillColor=#B6B6B6;fontColor=#333333;strokeColor=#666666;" parent="1" vertex="1">
+          <mxGeometry x="370" y="368" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ek11TIYo9zJ5LyfR9Jh_-12" value="/log" style="rounded=0;whiteSpace=wrap;html=1;align=left;fontStyle=3;spacingLeft=5;fillColor=#B6B6B6;fontColor=#333333;strokeColor=#666666;" parent="1" vertex="1">
+          <mxGeometry x="370" y="110" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ek11TIYo9zJ5LyfR9Jh_-13" value="/log" style="rounded=0;whiteSpace=wrap;html=1;align=left;fontStyle=3;spacingLeft=5;fillColor=#B6B6B6;fontColor=#333333;strokeColor=#666666;" parent="1" vertex="1">
+          <mxGeometry x="370" y="446.5" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ek11TIYo9zJ5LyfR9Jh_-15" value="/servo2" style="rounded=0;whiteSpace=wrap;html=1;align=left;fontStyle=3;spacingLeft=5;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="1130" y="120" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ek11TIYo9zJ5LyfR9Jh_-16" value="/servo1" style="rounded=0;whiteSpace=wrap;html=1;align=left;fontStyle=3;spacingLeft=5;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="1130" y="69.5" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ek11TIYo9zJ5LyfR9Jh_-19" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="950" y="94.5" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ek11TIYo9zJ5LyfR9Jh_-20" value="Servo controller 2" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="950" y="94.5" width="120" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ek11TIYo9zJ5LyfR9Jh_-21" value="10.10.2.2" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=2;fontSize=10;" parent="1" vertex="1">
+          <mxGeometry x="950" y="114.5" width="120" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ek11TIYo9zJ5LyfR9Jh_-35" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="950" y="170" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ek11TIYo9zJ5LyfR9Jh_-36" value="Servo controller 3" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="950" y="170" width="120" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ek11TIYo9zJ5LyfR9Jh_-37" value="10.10.2.3" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=2;fontSize=10;" parent="1" vertex="1">
+          <mxGeometry x="950" y="190" width="120" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ek11TIYo9zJ5LyfR9Jh_-43" value="&lt;b&gt;message format:&amp;nbsp;&lt;br&gt;&amp;nbsp; &amp;nbsp; setting frequency: &lt;/b&gt;&quot;freq=&amp;lt;frequency&amp;gt;&quot;, &lt;span style=&quot;font-style: normal;&quot;&gt;np: &quot;freq=200&quot;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-style: normal;&quot;&gt;responds: &quot;frequency=200&quot;&lt;br&gt;&lt;/span&gt;&lt;b&gt;&amp;nbsp; &amp;nbsp; enabling/disabling sensor: &lt;/b&gt;&quot;&amp;lt; s | t &amp;gt;&amp;lt;sensor nr&amp;gt; &amp;lt;1|0&amp;gt;&quot;, &lt;span style=&quot;font-style: normal;&quot;&gt;np: &quot;s3 1&quot; / &quot;t2 1&quot;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-style: normal;&quot;&gt;responds:&lt;/span&gt;&lt;span style=&quot;font-style: normal;&quot;&gt;&amp;nbsp;&quot;s3 ON&quot; /&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;font-style: normal;&quot;&gt;&amp;nbsp;&quot;t2 ON&quot;&lt;/span&gt;&lt;span style=&quot;font-style: normal;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;b&gt;&amp;nbsp; &amp;nbsp; calibrating sensor: &lt;/b&gt;&quot;&amp;lt; s | t &amp;gt;&amp;lt;sensor nr&amp;gt; a=&amp;lt;float&amp;gt; b=&amp;lt;float&amp;gt;&quot;, &lt;span style=&quot;font-style: normal;&quot;&gt;np: &quot;s4 a=2.345 b=0.234&quot; / &quot;t3 a=1.2 b=3.0&quot;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-style: normal;&quot;&gt;responds: &quot;s4 a=2.345 b=0.234&quot;&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;font-style: normal; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;/ &quot;t3 a=1.2 b=3.0&quot;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-style: normal; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;nbsp; &amp;nbsp; changing delay of thermocouple: &quot;t&amp;lt;sensor nr&amp;gt; d=&amp;lt;delay ms&amp;gt;&quot;, np: &quot;t3 d=1000&quot;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-style: normal; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;responds: &quot;t3 d=1000&quot;&lt;/span&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=2" parent="1" vertex="1">
+          <mxGeometry x="481" y="150" width="459" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="ek11TIYo9zJ5LyfR9Jh_-44" value="&lt;b&gt;message format: &lt;/b&gt;&quot;cl&amp;lt;nr&amp;gt; &amp;lt;0 | 1&amp;gt;&quot; lub &quot;vl&amp;lt;nr&amp;gt; &amp;lt;0 | 1&amp;gt;&quot;, np&quot; &quot;vl3 1&quot;&lt;br&gt;responds: &quot;vl3 1&quot;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=2" parent="1" vertex="1">
+          <mxGeometry x="480" y="486.5" width="380" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ek11TIYo9zJ5LyfR9Jh_-45" value="&lt;b&gt;message format:&lt;/b&gt; &quot;pr&amp;lt;nr&amp;gt; &amp;lt;0 | 1&amp;gt;&quot;, np: &quot;pr2 0&quot;&lt;br&gt;responds: &quot;pr2 0&quot;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=2" parent="1" vertex="1">
+          <mxGeometry x="480" y="522.5" width="330" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ek11TIYo9zJ5LyfR9Jh_-46" value="&lt;b&gt;message format:&lt;/b&gt; &quot;start&quot; lub &quot;set &amp;lt;nazwa wyjścia&amp;gt;-&amp;lt;0 | 1&amp;gt; &amp;lt;delay&amp;gt; ....&quot;&lt;br&gt;&lt;b&gt;przykład:&lt;/b&gt; &quot;set pr1-1 100 cl1-1 vl2-1 1000 pr1-0 vl2-0 cl1-0&quot;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=2" parent="1" vertex="1">
+          <mxGeometry x="481" y="558.5" width="410" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="ek11TIYo9zJ5LyfR9Jh_-47" value="&lt;b&gt;message format:&lt;/b&gt; &amp;lt;pusta wiadomość&amp;gt;; po wysłaniu stm systemowo się zresetuje" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=2" parent="1" vertex="1">
+          <mxGeometry x="480" y="298" width="330" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ek11TIYo9zJ5LyfR9Jh_-51" value="&lt;b&gt;message format:&lt;/b&gt; brak - tylko odczyt, box loguje tutaj" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=2" parent="1" vertex="1">
+          <mxGeometry x="480" y="446.5" width="330" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ek11TIYo9zJ5LyfR9Jh_-53" value="&lt;b&gt;message format:&lt;/b&gt; &amp;lt;pusta wiadomość&amp;gt;; po wysłaniu stm systemowo się zresetuje" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=2" parent="1" vertex="1">
+          <mxGeometry x="481" y="-38.5" width="330" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ek11TIYo9zJ5LyfR9Jh_-54" value="&lt;b&gt;message format:&lt;/b&gt; &amp;lt;pusta wiadomość&amp;gt;; po wysłaniu na /log pojawi się status urzadzenia" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=2" parent="1" vertex="1">
+          <mxGeometry x="481" y="-3.5" width="330" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ek11TIYo9zJ5LyfR9Jh_-55" value="&lt;b&gt;message format: &lt;/b&gt;&amp;lt;pusta wiadomość&amp;gt;; po wysłaniu urządzenie zabrzęczy i wyśle wiadomość na /log" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=2" parent="1" vertex="1">
+          <mxGeometry x="481" y="31.5" width="330" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ek11TIYo9zJ5LyfR9Jh_-56" value="&lt;b&gt;message format:&lt;/b&gt; &amp;lt;pusta wiadomość&amp;gt;; po wysłaniu urządzenie odpowie &quot;pong&quot; na /log" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=2" parent="1" vertex="1">
+          <mxGeometry x="481" y="66.5" width="330" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ek11TIYo9zJ5LyfR9Jh_-57" value="&lt;b&gt;message format:&lt;/b&gt; brak - tylko odczyt, box loguje tutaj" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=2" parent="1" vertex="1">
+          <mxGeometry x="481" y="110" width="330" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ek11TIYo9zJ5LyfR9Jh_-73" value="&lt;b&gt;message format:&lt;/b&gt;&amp;nbsp;&lt;br&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;b&gt;&amp;nbsp; &amp;nbsp; position change:&lt;/b&gt;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;nbsp;&amp;nbsp;&lt;/span&gt;&quot;&amp;lt;servo position 0-180 deg&amp;gt;&quot; ie:&lt;b&gt;&amp;nbsp;&lt;/b&gt;&quot;45&quot;, &quot;0&quot;, &quot;90&quot;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;responds: &quot;servo1=45&quot;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;nbsp; &amp;nbsp; &lt;b&gt;position change to ON/OFF: &lt;/b&gt;&quot;&amp;lt;ON|OFF&amp;gt;&quot; ie: &quot;ON&quot;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;responds: &quot;servo1=ON &amp;lt;position deg&amp;gt;&quot;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;b&gt;&amp;nbsp; &amp;nbsp; ON/OFF position change:&lt;/b&gt; &quot;&amp;lt;OFF position&amp;gt; &amp;lt;ON position&amp;gt;&quot; ie: &quot;33 143&quot;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;responds: &quot;servo1 33 143&quot;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=2" parent="1" vertex="1">
+          <mxGeometry x="1240" y="60" width="430" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="ek11TIYo9zJ5LyfR9Jh_-75" value="&lt;b&gt;message format:&lt;/b&gt; brak - tylko odczyt, urządzenie loguje tutaj jak dostanie wiadomość o zmianie obrotu serwa" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=2" parent="1" vertex="1">
+          <mxGeometry x="1240" y="175" width="330" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ek11TIYo9zJ5LyfR9Jh_-76" value="&lt;b&gt;message format:&lt;/b&gt; &amp;lt;pusta wiadomość&amp;gt;; po wysłaniu na /log pojawi się status urzadzenia" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=2" parent="1" vertex="1">
+          <mxGeometry x="481" y="333" width="330" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ek11TIYo9zJ5LyfR9Jh_-77" value="&lt;b&gt;message format: &lt;/b&gt;&amp;lt;pusta wiadomość&amp;gt;; po wysłaniu urządzenie zabrzęczy i wyśle wiadomość na /log" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=2" parent="1" vertex="1">
+          <mxGeometry x="481" y="368" width="330" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ek11TIYo9zJ5LyfR9Jh_-78" value="&lt;b&gt;message format:&lt;/b&gt; &amp;lt;pusta wiadomość&amp;gt;; po wysłaniu urządzenie odpowie &quot;pong&quot; na /log" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=2" parent="1" vertex="1">
+          <mxGeometry x="481" y="403" width="330" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="n9kKf9SXr7JsbK8EIOWb-1" value="/status" style="rounded=0;whiteSpace=wrap;html=1;align=left;fontStyle=3;spacingLeft=5;fillColor=#B6B6B6;fontColor=#333333;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="1120" y="298" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="n9kKf9SXr7JsbK8EIOWb-2" value="/log" style="rounded=0;whiteSpace=wrap;html=1;align=left;fontStyle=3;spacingLeft=5;fillColor=#B6B6B6;fontColor=#333333;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="1120" y="338" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="n9kKf9SXr7JsbK8EIOWb-3" value="&lt;b&gt;message format:&lt;/b&gt; &amp;lt;pusta wiadomość&amp;gt;; po wysłaniu na /log pojawi się status urzadzenia" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=2" vertex="1" parent="1">
+          <mxGeometry x="1241" y="286.5" width="330" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="n9kKf9SXr7JsbK8EIOWb-4" value="&lt;b&gt;message format:&lt;/b&gt; brak - tylko odczyt, twr loguje tutaj" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=2" vertex="1" parent="1">
+          <mxGeometry x="1241" y="330" width="330" height="31.5" as="geometry" />
+        </mxCell>
+        <mxCell id="n9kKf9SXr7JsbK8EIOWb-5" value="&lt;b&gt;message format:&lt;/b&gt;&amp;nbsp;&quot;&amp;lt; vent | servo | mityczny &amp;gt; &amp;lt; ON | OFF &amp;gt;&quot;,&amp;nbsp;&lt;div&gt;np: &quot;servo ON&quot; / &quot;vent OFF&quot; / &quot;mityczny ON&quot;&lt;div&gt;responds:&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&quot;servo ON&quot; / &quot;vent OFF&quot; / &quot;mityczny ON&quot;&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=2" vertex="1" parent="1">
+          <mxGeometry x="1241" y="380" width="579" height="31.5" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

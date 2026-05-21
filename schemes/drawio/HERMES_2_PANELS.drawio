@@ -1,0 +1,614 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.0.16 Chrome/132.0.6834.196 Electron/34.2.0 Safari/537.36" version="26.0.16">
+  <diagram name="Page-1" id="Csmka_ASRlYfPegmOJhs">
+    <mxGraphModel dx="5848" dy="3498" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-1" value="PC" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="40" y="430" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-2" value="19V @ 100W" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontColor=#666666;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="150" y="490" width="90" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-3" value="Router" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="1085" y="430" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-4" value="12V @ 1A" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontColor=#666666;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="1195" y="490" width="90" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-5" value="8 port switch with 4 PoE ports" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="600" y="430" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-6" value="53.5V @ 1A" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontColor=#666666;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="710" y="490" width="90" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-8" value="8 port switch" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="850" y="430" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-9" value="5V @ 1A" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontColor=#666666;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="960" y="490" width="90" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-10" value="Access Point" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="320" y="430" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-11" value="24V @ 0.25A" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontColor=#666666;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="430" y="490" width="90" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-12" value="zasilacz 24V / 600W" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="-1170" y="280" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-13" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" parent="1" vertex="1">
+          <mxGeometry x="210" y="650" width="900" height="600" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-14" value="&lt;i&gt;&lt;font style=&quot;color: rgb(102, 102, 102);&quot;&gt;Hermes 2 Panel 300x200 mm&lt;/font&gt;&lt;/i&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="210" y="620" width="310" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-15" value="patch panel 8 port" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" parent="1" vertex="1">
+          <mxGeometry x="290" y="710" width="605" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-16" value="&lt;i&gt;&lt;font style=&quot;color: rgb(102, 102, 102);&quot;&gt;Patch panel 205x45 mm&lt;/font&gt;&lt;/i&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="290" y="680" width="310" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-17" value="patch panel 8 port" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" parent="1" vertex="1">
+          <mxGeometry x="290" y="895" width="605" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-18" value="&lt;i&gt;&lt;font style=&quot;color: rgb(102, 102, 102);&quot;&gt;Patch panel 205x45 mm&lt;/font&gt;&lt;/i&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="290" y="865" width="310" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-19" value="WEIPU SF21 s5" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="290" y="1130" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-20" value="VOLTOMETER" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="490" y="1090" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-21" value="24V LED&lt;br&gt;12mm" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="300" y="1070" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-23" value="ANETNNA RJ45 with Passive 24V PoE" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" parent="1" vertex="1">
+          <mxGeometry x="970" y="795" width="90" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-24" value="SMA AP" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" parent="1" vertex="1">
+          <mxGeometry x="945" y="710" width="55" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-25" value="SMA AP" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" parent="1" vertex="1">
+          <mxGeometry x="1030" y="710" width="55" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-26" value="Rocket umbillical - DSUB connector" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#e1d5e7;strokeColor=#9673a6;" parent="1" vertex="1">
+          <mxGeometry x="975" y="955" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-27" value="PC USB A" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="870" y="1090" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-28" value="PC HDMI" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="970" y="1090" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-29" value="PC USB A" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="770" y="1090" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-32" value="&lt;span&gt;Minisforum UM760&lt;/span&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=9;fontColor=#666666;fontStyle=2" parent="1" vertex="1">
+          <mxGeometry x="40" y="430" width="120" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-33" value="&lt;span&gt;mikrotik heX PoE&lt;/span&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=9;fontColor=#666666;fontStyle=2" parent="1" vertex="1">
+          <mxGeometry x="1085" y="430" width="120" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-34" value="&lt;span&gt;&amp;nbsp;TP-Link TL-SG108PE&lt;/span&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=9;fontColor=#666666;fontStyle=2" parent="1" vertex="1">
+          <mxGeometry x="600" y="430" width="190" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-35" value="&lt;span&gt;D-Link DGS-108&lt;/span&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=9;fontColor=#666666;fontStyle=2" parent="1" vertex="1">
+          <mxGeometry x="850" y="430" width="120" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-36" value="&lt;span&gt;omada EAP110&lt;/span&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=9;fontColor=#666666;fontStyle=2" parent="1" vertex="1">
+          <mxGeometry x="320" y="430" width="120" height="20" as="geometry" />
+        </mxCell>
+        <UserObject label="&lt;span&gt;LINK&lt;/span&gt;" link="https://allegro.pl/oferta/zasilacz-led-600w-24v-hermetyczny-ip67-transformator-do-tasm-wodoodporny-17496633112" id="7rGutjB6sU6zHWEEaSdv-37">
+          <mxCell style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=9;fontColor=#666666;fontStyle=2" parent="1" vertex="1">
+            <mxGeometry x="-1160" y="280" width="120" height="20" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-38" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" parent="1" vertex="1">
+          <mxGeometry x="-1230" y="650" width="900" height="600" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-39" value="&lt;i&gt;&lt;font style=&quot;color: rgb(102, 102, 102);&quot;&gt;Hermes 2 Panel 300x200 mm&lt;/font&gt;&lt;/i&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-1230" y="620" width="310" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-54" value="WEIPU SF21 s5" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="-880" y="1120" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-56" value="230V IN" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="-1160" y="1110" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-57" value="WEIPU SF21 s5" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="-790" y="1120" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-58" value="WEIPU SF21 s5" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="-700" y="1120" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-59" value="WEIPU SF21 s5" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="-600" y="1120" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-60" value="WEIPU SF21 s5" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="-510" y="1120" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-61" value="WEIPU SF21 s5" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="-420" y="1120" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-62" value="" style="endArrow=none;dashed=1;html=1;strokeWidth=13;rounded=0;fontSize=20;strokeColor=#666666;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-80" y="1530" as="sourcePoint" />
+            <mxPoint x="-80" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-64" value="SERVER BOX" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=56;fontStyle=1;fontColor=#666666;spacingLeft=40;" parent="1" vertex="1">
+          <mxGeometry x="-80" width="1400" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-65" value="" style="endArrow=none;dashed=1;html=1;strokeWidth=13;rounded=0;fontSize=20;strokeColor=#666666;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1320" y="1520" as="sourcePoint" />
+            <mxPoint x="1320" y="-10" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-67" value="" style="endArrow=none;dashed=1;html=1;strokeWidth=13;rounded=0;fontSize=20;strokeColor=#666666;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-1480" y="1520" as="sourcePoint" />
+            <mxPoint x="-1480" y="-10" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-68" value="CONTROL BOX" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=56;fontStyle=1;fontColor=#666666;spacingLeft=40;" parent="1" vertex="1">
+          <mxGeometry x="1320" width="1400" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-69" value="" style="endArrow=none;dashed=1;html=1;strokeWidth=13;rounded=0;fontSize=20;strokeColor=#666666;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2720" y="1530" as="sourcePoint" />
+            <mxPoint x="2720" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-70" value="MEASUREMENT BOX" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=56;fontStyle=1;fontColor=#666666;spacingLeft=40;" parent="1" vertex="1">
+          <mxGeometry x="2720" y="10" width="1400" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-71" value="" style="endArrow=none;dashed=1;html=1;strokeWidth=13;rounded=0;fontSize=20;strokeColor=#666666;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="4120" y="1540" as="sourcePoint" />
+            <mxPoint x="4120" y="10" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-72" value="230V AC IN" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=17;" parent="1" vertex="1">
+          <mxGeometry x="-885" y="130" width="150" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-73" value="" style="endArrow=block;html=1;rounded=1;curved=0;endFill=1;strokeWidth=4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" source="7rGutjB6sU6zHWEEaSdv-72" target="7rGutjB6sU6zHWEEaSdv-12" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-750" y="260" as="sourcePoint" />
+            <mxPoint x="-700" y="210" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="-810" y="200" />
+              <mxPoint x="-1070" y="200" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-74" value="24V DC IN" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=17;" parent="1" vertex="1">
+          <mxGeometry x="490" y="80" width="150" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-75" value="" style="endArrow=block;html=1;rounded=1;curved=0;endFill=1;strokeWidth=4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fillColor=#f8cecc;strokeColor=#b85450;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="7rGutjB6sU6zHWEEaSdv-74" target="7rGutjB6sU6zHWEEaSdv-76" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="625" y="210" as="sourcePoint" />
+            <mxPoint x="565" y="220" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="565" y="200" />
+              <mxPoint x="140" y="200" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-76" value="Przetwornica 24V / 19V @ 5A" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="40" y="280" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-82" value="Przetwornica 24V / 53.5V @ 1A" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="600" y="280" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-84" value="" style="endArrow=block;html=1;rounded=1;curved=0;endFill=1;strokeWidth=4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fillColor=#f8cecc;strokeColor=#b85450;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="7rGutjB6sU6zHWEEaSdv-74" target="7rGutjB6sU6zHWEEaSdv-82" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="575" y="120" as="sourcePoint" />
+            <mxPoint x="150" y="290" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="565" y="200" />
+              <mxPoint x="700" y="200" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-87" value="" style="endArrow=block;html=1;rounded=1;curved=0;endFill=1;strokeWidth=4;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" target="7rGutjB6sU6zHWEEaSdv-10" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="420" y="200" as="sourcePoint" />
+            <mxPoint x="410.4" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-89" value="" style="endArrow=block;html=1;rounded=1;curved=0;endFill=1;strokeWidth=4;fillColor=#f8cecc;strokeColor=#b85450;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="7rGutjB6sU6zHWEEaSdv-76" target="7rGutjB6sU6zHWEEaSdv-1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="390" y="370" as="sourcePoint" />
+            <mxPoint x="640" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-90" value="" style="endArrow=block;html=1;rounded=1;curved=0;endFill=1;strokeWidth=4;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" target="7rGutjB6sU6zHWEEaSdv-8" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="950" y="120" as="sourcePoint" />
+            <mxPoint x="740" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-91" value="" style="endArrow=block;html=1;rounded=1;curved=0;endFill=1;strokeWidth=4;fillColor=#f8cecc;strokeColor=#b85450;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.526;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="7rGutjB6sU6zHWEEaSdv-82" target="7rGutjB6sU6zHWEEaSdv-34" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="470" y="370" as="sourcePoint" />
+            <mxPoint x="260" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-92" value="POWER BOX" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=56;fontStyle=1;fontColor=#666666;spacingLeft=40;" parent="1" vertex="1">
+          <mxGeometry x="-1480" width="1400" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-93" value="ON&lt;div&gt;switch&lt;br&gt;16mm&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="380" y="1100" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-94" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" parent="1" vertex="1">
+          <mxGeometry x="1560" y="640" width="900" height="600" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-95" value="&lt;i&gt;&lt;font style=&quot;color: rgb(102, 102, 102);&quot;&gt;Hermes 2 Panel 300x200 mm&lt;/font&gt;&lt;/i&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="1560" y="610" width="310" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-96" value="Pyro confly connector" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="1830" y="925" width="110" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-97" value="Pyro confly connector" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="2300" y="925" width="110" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-98" value="Pyro confly connector" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="2080" y="925" width="110" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-99" value="Pyro confly connector" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="1620" y="925" width="110" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-100" value="WEIPU SF21 s5" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="1625" y="1140" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-101" value="VOLTOMETER" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="1810" y="1100" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-102" value="24V LED" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="1635" y="1080" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-103" value="RJ45&amp;nbsp;&lt;div&gt;connector&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" parent="1" vertex="1">
+          <mxGeometry x="2110" y="1090" width="90" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-104" value="ON&lt;div&gt;switch&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="1715" y="1110" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-105" value="WEIPU&lt;br&gt;SP13 s2" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="1620" y="690" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-115" value="16 channel relay module" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="1560" y="440" width="200" height="80" as="geometry" />
+        </mxCell>
+        <UserObject label="&lt;span&gt;LINK&lt;/span&gt;" link="https://botland.com.pl/przekazniki-przekazniki-arduino/6940-modul-przekaznikow-16-kanalow-z-optoizolacja-styki-10a250vac-cewka-5v-5904422359911.html" id="7rGutjB6sU6zHWEEaSdv-117">
+          <mxCell style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=9;fontColor=#666666;fontStyle=2" parent="1" vertex="1">
+            <mxGeometry x="1560" y="440" width="190" height="20" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-124" value="STM32 F411 RE" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="1840" y="280" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-127" value="TWR2 pyro module" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="1840" y="440" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-128" value="PYRO power IN" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="2330" y="1110" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-129" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" parent="1" vertex="1">
+          <mxGeometry x="2975" y="640" width="900" height="600" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-130" value="WEIPU SF21 s5" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="3040" y="1140" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-131" value="VOLTOMETER" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="3225" y="1100" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-132" value="24V LED" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="3050" y="1080" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-133" value="RJ45&amp;nbsp;&lt;div&gt;connector&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" parent="1" vertex="1">
+          <mxGeometry x="3525" y="1090" width="90" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-134" value="ON&lt;div&gt;switch&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="3130" y="1110" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-135" value="WEIPU SF13 s5" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="3090" y="710" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-136" value="WEIPU SF13 s5" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="3215" y="710" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-137" value="WEIPU SF13 s5" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="3342.5" y="710" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-138" value="WEIPU SF13 s5" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="3090" y="825" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-139" value="WEIPU SF13 s5" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="3215" y="825" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-140" value="WEIPU SF13 s5" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="3342.5" y="825" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-141" value="WEIPU SF13 s5" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="3453.75" y="710" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-142" value="WEIPU SF13 s5" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="3578.75" y="710" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-143" value="WEIPU SF13 s5" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="3706.25" y="710" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-144" value="WEIPU SF13 s5" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="3453.75" y="825" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-145" value="WEIPU SF13 s5" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="3578.75" y="825" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-146" value="WEIPU SF13 s5" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="3706.25" y="825" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-147" value="MUSHROOM" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="-1160" y="970" width="120" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-148" value="ON/OFF switch" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="-1000" y="1110" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-149" value="zasilacz 12V / 600W" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="-910" y="280" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-150" value="zasilacz 5V / 40W" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="-630" y="280" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-151" value="" style="endArrow=block;html=1;rounded=1;curved=0;endFill=1;strokeWidth=4;fillColor=#f8cecc;strokeColor=#b85450;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-810.21" y="180" as="sourcePoint" />
+            <mxPoint x="-809.8" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-152" value="" style="endArrow=block;html=1;rounded=1;curved=0;endFill=1;strokeWidth=4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fillColor=#f8cecc;strokeColor=#b85450;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" target="7rGutjB6sU6zHWEEaSdv-150" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-810" y="160" as="sourcePoint" />
+            <mxPoint x="-1070" y="280" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="-810" y="200" />
+              <mxPoint x="-530" y="200" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-153" value="5V DC IN" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=17;" parent="1" vertex="1">
+          <mxGeometry x="877.5" y="80" width="150" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-154" value="" style="endArrow=block;html=1;rounded=1;curved=0;endFill=1;strokeWidth=4;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1182.5" y="120" as="sourcePoint" />
+            <mxPoint x="1182.5" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-155" value="12V DC IN" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=17;" parent="1" vertex="1">
+          <mxGeometry x="1110" y="80" width="150" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-157" value="WEIPU&lt;br&gt;SP13 s4" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="1620" y="815" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-158" value="WEIPU&lt;br&gt;SP13 s2" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="1760" y="690" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-159" value="WEIPU&lt;br&gt;SP13 s2" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="1900" y="690" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-160" value="WEIPU&lt;br&gt;SP13 s2" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="2050" y="690" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-161" value="WEIPU&lt;br&gt;SP13 s2" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="2200" y="690" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-162" value="WEIPU&lt;br&gt;SP13 s2" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="2330" y="690" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-163" value="WEIPU&lt;br&gt;SP13 s4" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="1760" y="815" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-164" value="WEIPU&lt;br&gt;SP13 s4" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="1900" y="815" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-165" value="WEIPU&lt;br&gt;SP13 s4" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="2050" y="815" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-166" value="WEIPU&lt;br&gt;SP13 s4" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="2200" y="815" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-167" value="WEIPU&lt;br&gt;SP13 s4" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="2330" y="815" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-168" value="12/24 V solleoid valve switches" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=2;fontColor=#666666;" parent="1" vertex="1">
+          <mxGeometry x="1600" y="785" width="260" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-169" value="Contach switches" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=2;fontColor=#666666;" parent="1" vertex="1">
+          <mxGeometry x="1595" y="660" width="260" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-170" value="&lt;font style=&quot;font-size: 31px;&quot;&gt;TODO - NIEDOKOŃCZONE&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=3;fontColor=#FF3333;" parent="1" vertex="1">
+          <mxGeometry x="1590" y="315" width="420" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="7rGutjB6sU6zHWEEaSdv-171" value="&lt;font style=&quot;font-size: 31px;&quot;&gt;TODO - NIEDOKOŃCZONE&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=3;fontColor=#FF3333;" parent="1" vertex="1">
+          <mxGeometry x="2955" y="247.5" width="420" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="kh-qdt0hu3D2n_J__IGW-1" value="&lt;font style=&quot;font-size: 31px;&quot;&gt;TODO - NIEDOKOŃCZONE&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=3;fontColor=#FF3333;" vertex="1" parent="1">
+          <mxGeometry x="3170" y="885" width="420" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="kh-qdt0hu3D2n_J__IGW-2" value="https://www.pcfelectronics.nl/nl/ac-connector-male-230v.html" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-1275" y="1190" width="330" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="kh-qdt0hu3D2n_J__IGW-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="kh-qdt0hu3D2n_J__IGW-3" target="7rGutjB6sU6zHWEEaSdv-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kh-qdt0hu3D2n_J__IGW-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="kh-qdt0hu3D2n_J__IGW-3" target="7rGutjB6sU6zHWEEaSdv-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <UserObject label="https://pl.aliexpress.com/item/1005003803735398.html?gatewayAdapt=glo2pol" link="https://pl.aliexpress.com/item/1005003803735398.html?gatewayAdapt=glo2pol" id="kh-qdt0hu3D2n_J__IGW-3">
+          <mxCell style="text;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="820" y="640" width="450" height="40" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="kh-qdt0hu3D2n_J__IGW-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="kh-qdt0hu3D2n_J__IGW-4" target="7rGutjB6sU6zHWEEaSdv-93">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <UserObject label="https://pl.aliexpress.com/item/1005004981678168.html?gatewayAdapt=glo2pol" link="https://pl.aliexpress.com/item/1005004981678168.html?gatewayAdapt=glo2pol" id="kh-qdt0hu3D2n_J__IGW-4">
+          <mxCell style="text;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="300" y="1320" width="450" height="40" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="kh-qdt0hu3D2n_J__IGW-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="kh-qdt0hu3D2n_J__IGW-5" target="7rGutjB6sU6zHWEEaSdv-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <UserObject label="https://pl.aliexpress.com/item/1005006509086830.html?gatewayAdapt=glo2pol" link="https://pl.aliexpress.com/item/1005006509086830.html?gatewayAdapt=glo2pol" id="kh-qdt0hu3D2n_J__IGW-5">
+          <mxCell style="text;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="-60" y="990" width="450" height="40" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="https://pl.aliexpress.com/item/1005005875991858.html?gatewayAdapt=glo2pol" link="https://pl.aliexpress.com/item/1005005875991858.html?gatewayAdapt=glo2pol" id="kh-qdt0hu3D2n_J__IGW-6">
+          <mxCell style="text;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="-1000" y="1070" width="450" height="40" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="kh-qdt0hu3D2n_J__IGW-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="kh-qdt0hu3D2n_J__IGW-7" target="7rGutjB6sU6zHWEEaSdv-29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kh-qdt0hu3D2n_J__IGW-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="kh-qdt0hu3D2n_J__IGW-7" target="7rGutjB6sU6zHWEEaSdv-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <UserObject label="https://pl.aliexpress.com/item/1005005363341111.html?gatewayAdapt=glo2pol" link="https://pl.aliexpress.com/item/1005005363341111.html?gatewayAdapt=glo2pol" id="kh-qdt0hu3D2n_J__IGW-7">
+          <mxCell style="text;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="785" y="1220" width="450" height="40" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="kh-qdt0hu3D2n_J__IGW-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="kh-qdt0hu3D2n_J__IGW-8" target="7rGutjB6sU6zHWEEaSdv-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <UserObject label="https://pl.aliexpress.com/item/1005005363341111.html?gatewayAdapt=glo2pol" link="https://pl.aliexpress.com/item/1005005363341111.html?gatewayAdapt=glo2pol" id="kh-qdt0hu3D2n_J__IGW-8">
+          <mxCell style="text;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="860" y="1060" width="450" height="40" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="kh-qdt0hu3D2n_J__IGW-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="kh-qdt0hu3D2n_J__IGW-9" target="7rGutjB6sU6zHWEEaSdv-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <UserObject label="https://pl.aliexpress.com/item/1005007204678045.html?gatewayAdapt=glo2pol" link="https://pl.aliexpress.com/item/1005007204678045.html?gatewayAdapt=glo2pol" id="kh-qdt0hu3D2n_J__IGW-9">
+          <mxCell style="text;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="1000" y="760" width="450" height="40" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="https://pl.aliexpress.com/item/1005006903685025.html?gatewayAdapt=glo2pol" link="https://pl.aliexpress.com/item/1005006903685025.html?gatewayAdapt=glo2pol" id="kh-qdt0hu3D2n_J__IGW-10">
+          <mxCell style="text;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="390" y="730" width="450" height="40" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="kh-qdt0hu3D2n_J__IGW-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="kh-qdt0hu3D2n_J__IGW-11" target="7rGutjB6sU6zHWEEaSdv-99">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kh-qdt0hu3D2n_J__IGW-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="kh-qdt0hu3D2n_J__IGW-11" target="7rGutjB6sU6zHWEEaSdv-97">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kh-qdt0hu3D2n_J__IGW-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="kh-qdt0hu3D2n_J__IGW-11" target="7rGutjB6sU6zHWEEaSdv-96">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kh-qdt0hu3D2n_J__IGW-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="kh-qdt0hu3D2n_J__IGW-11" target="7rGutjB6sU6zHWEEaSdv-98">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <UserObject label="https://pl.farnell.com/cliff-electronic-components/cp30240/tb-power-distribution-2pos-csk/dp/2491585" link="https://pl.farnell.com/cliff-electronic-components/cp30240/tb-power-distribution-2pos-csk/dp/2491585" id="kh-qdt0hu3D2n_J__IGW-11">
+          <mxCell style="text;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="1790" y="875" width="560" height="50" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="kh-qdt0hu3D2n_J__IGW-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="kh-qdt0hu3D2n_J__IGW-12" target="7rGutjB6sU6zHWEEaSdv-101">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <UserObject label="https://pl.aliexpress.com/item/1005005631605113.html?gatewayAdapt=glo2pol" link="https://pl.aliexpress.com/item/1005005631605113.html?gatewayAdapt=glo2pol" id="kh-qdt0hu3D2n_J__IGW-12">
+          <mxCell style="text;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="1740" y="1210" width="450" height="40" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="https://pl.aliexpress.com/item/1005005631605113.html?gatewayAdapt=glo2pol" link="https://pl.aliexpress.com/item/1005005631605113.html?gatewayAdapt=glo2pol" id="kh-qdt0hu3D2n_J__IGW-13">
+          <mxCell style="text;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="460" y="1060" width="450" height="40" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="kh-qdt0hu3D2n_J__IGW-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.375;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="kh-qdt0hu3D2n_J__IGW-13" target="7rGutjB6sU6zHWEEaSdv-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kh-qdt0hu3D2n_J__IGW-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="kh-qdt0hu3D2n_J__IGW-29" target="7rGutjB6sU6zHWEEaSdv-104">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <UserObject label="https://pl.aliexpress.com/item/1005004981678168.html?gatewayAdapt=glo2pol" link="https://pl.aliexpress.com/item/1005004981678168.html?gatewayAdapt=glo2pol" id="kh-qdt0hu3D2n_J__IGW-29">
+          <mxCell style="text;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="1435" y="1320" width="450" height="40" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="kh-qdt0hu3D2n_J__IGW-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="kh-qdt0hu3D2n_J__IGW-31" target="7rGutjB6sU6zHWEEaSdv-102">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <UserObject label="https://pl.aliexpress.com/item/1005006509086830.html?gatewayAdapt=glo2pol" link="https://pl.aliexpress.com/item/1005006509086830.html?gatewayAdapt=glo2pol" id="kh-qdt0hu3D2n_J__IGW-31">
+          <mxCell style="text;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="1145" y="1030" width="450" height="40" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="kh-qdt0hu3D2n_J__IGW-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="kh-qdt0hu3D2n_J__IGW-33" target="7rGutjB6sU6zHWEEaSdv-128">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <UserObject label="https://pl.aliexpress.com/item/1005007054435473.html?gatewayAdapt=glo2pol" link="https://pl.aliexpress.com/item/1005007054435473.html?gatewayAdapt=glo2pol" id="kh-qdt0hu3D2n_J__IGW-33">
+          <mxCell style="text;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="2110" y="1320" width="450" height="40" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div data-ccp-timestamp=&quot;1748530262042&quot;&gt;&lt;div&gt;&lt;a href=&quot;https://www.piekarz.pl/20321-gniazdo-weipu-sp1312-s2-c-2-tory/&quot;&gt;https://www.piekarz.pl/20321-gniazdo-weipu-sp1312-s2-c-2-tory/&lt;/a&gt;&lt;/div&gt;&lt;/div&gt;" link="&lt;div data-ccp-timestamp=&quot;1748530262042&quot;&gt;&lt;div&gt;&lt;a href=&quot;https://www.piekarz.pl/20321-gniazdo-weipu-sp1312-s2-c-2-tory/&quot;&gt;https://www.piekarz.pl/20321-gniazdo-weipu-sp1312-s2-c-2-tory/&lt;/a&gt;&lt;/div&gt;&lt;/div&gt;" id="kh-qdt0hu3D2n_J__IGW-36">
+          <mxCell style="text;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+            <mxGeometry x="1940" y="660" width="380" height="40" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div data-ccp-timestamp=&quot;1748530270875&quot;&gt;&lt;div&gt;&lt;a href=&quot;https://www.piekarz.pl/20366-gniazdo-weipu-sp1312-s4-c-4-tory/&quot;&gt;https://www.piekarz.pl/20366-gniazdo-weipu-sp1312-s4-c-4-tory/&lt;/a&gt;&lt;/div&gt;&lt;/div&gt;" link="&lt;div data-ccp-timestamp=&quot;1748530270875&quot;&gt;&lt;div&gt;&lt;a href=&quot;https://www.piekarz.pl/20366-gniazdo-weipu-sp1312-s4-c-4-tory/&quot;&gt;https://www.piekarz.pl/20366-gniazdo-weipu-sp1312-s4-c-4-tory/&lt;/a&gt;&lt;/div&gt;&lt;/div&gt;" id="kh-qdt0hu3D2n_J__IGW-37">
+          <mxCell style="text;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+            <mxGeometry x="1890" y="785" width="380" height="40" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="kh-qdt0hu3D2n_J__IGW-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="kh-qdt0hu3D2n_J__IGW-38" target="7rGutjB6sU6zHWEEaSdv-54">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-570" y="1210" />
+              <mxPoint x="-850" y="1210" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kh-qdt0hu3D2n_J__IGW-40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="kh-qdt0hu3D2n_J__IGW-38" target="7rGutjB6sU6zHWEEaSdv-57">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kh-qdt0hu3D2n_J__IGW-41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="kh-qdt0hu3D2n_J__IGW-38" target="7rGutjB6sU6zHWEEaSdv-61">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kh-qdt0hu3D2n_J__IGW-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="kh-qdt0hu3D2n_J__IGW-38" target="7rGutjB6sU6zHWEEaSdv-59">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kh-qdt0hu3D2n_J__IGW-43" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="kh-qdt0hu3D2n_J__IGW-38" target="7rGutjB6sU6zHWEEaSdv-58">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kh-qdt0hu3D2n_J__IGW-44" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="kh-qdt0hu3D2n_J__IGW-38" target="7rGutjB6sU6zHWEEaSdv-60">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <UserObject label="&lt;div data-ccp-timestamp=&quot;1748530290690&quot;&gt;&lt;div&gt;&lt;a href=&quot;https://www.piekarz.pl/27480-gniazdo-weipu-sp2112-s5-1c-5-torow/&quot;&gt;https://www.piekarz.pl/27480-gniazdo-weipu-sp2112-s5-1c-5-torow/&lt;/a&gt;&lt;/div&gt;&lt;/div&gt;" link="&lt;div data-ccp-timestamp=&quot;1748530290690&quot;&gt;&lt;div&gt;&lt;a href=&quot;https://www.piekarz.pl/27480-gniazdo-weipu-sp2112-s5-1c-5-torow/&quot;&gt;https://www.piekarz.pl/27480-gniazdo-weipu-sp2112-s5-1c-5-torow/&lt;/a&gt;&lt;/div&gt;&lt;/div&gt;" id="kh-qdt0hu3D2n_J__IGW-38">
+          <mxCell style="text;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+            <mxGeometry x="-765" y="1240" width="390" height="40" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="kh-qdt0hu3D2n_J__IGW-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="kh-qdt0hu3D2n_J__IGW-45" target="7rGutjB6sU6zHWEEaSdv-147">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <UserObject label="https://www.walmart.com/ip/22mm-Mushroom-Latching-Emergency-Stop-Push-Button-Switch-W-Emergency-Stop-Sign/597750095" link="https://www.walmart.com/ip/22mm-Mushroom-Latching-Emergency-Stop-Push-Button-Switch-W-Emergency-Stop-Sign/597750095" id="kh-qdt0hu3D2n_J__IGW-45">
+          <mxCell style="text;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="-1190" y="855" width="560" height="50" as="geometry" />
+          </mxCell>
+        </UserObject>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

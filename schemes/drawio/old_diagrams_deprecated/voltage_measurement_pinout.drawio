@@ -1,0 +1,49 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.0.16 Chrome/132.0.6834.196 Electron/34.2.0 Safari/537.36" version="26.0.16">
+  <diagram name="Page-1" id="bIkRX7u7oTwYQCVouU-k">
+    <mxGraphModel dx="1114" dy="1201" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="g9xzAAJEPb10rzPm3uv0-1" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#B3B3B3;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="125" y="80" width="600" height="600" as="geometry" />
+        </mxCell>
+        <mxCell id="g9xzAAJEPb10rzPm3uv0-2" value="GND" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fontSize=32;fillColor=#545454;" vertex="1" parent="1">
+          <mxGeometry x="285" y="210" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="g9xzAAJEPb10rzPm3uv0-3" value="GND" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fontSize=32;fillColor=#545454;" vertex="1" parent="1">
+          <mxGeometry x="475" y="210" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="g9xzAAJEPb10rzPm3uv0-4" value="5V" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fontSize=32;fillColor=#FF3333;" vertex="1" parent="1">
+          <mxGeometry x="205" y="360" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="g9xzAAJEPb10rzPm3uv0-5" value="14V" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fontSize=32;fillColor=#FF3333;" vertex="1" parent="1">
+          <mxGeometry x="555" y="360" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="g9xzAAJEPb10rzPm3uv0-6" value="OUT" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fontSize=32;fillColor=#7F00FF;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="385" y="500" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="g9xzAAJEPb10rzPm3uv0-7" value="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=39;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="555" y="235" width="40" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="g9xzAAJEPb10rzPm3uv0-8" value="2" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=39;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="245" y="235" width="40" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="g9xzAAJEPb10rzPm3uv0-9" value="4" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=39;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="285" y="385" width="40" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="g9xzAAJEPb10rzPm3uv0-10" value="3" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=39;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="515" y="385" width="40" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="g9xzAAJEPb10rzPm3uv0-11" value="5" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=39;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="345" y="525" width="40" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="g9xzAAJEPb10rzPm3uv0-12" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#050505;" vertex="1" parent="1">
+          <mxGeometry x="400" y="80" width="50" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="g9xzAAJEPb10rzPm3uv0-13" value="WEIPU SP13 s5 MALE" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=2;fontSize=18;fontColor=#737373;" vertex="1" parent="1">
+          <mxGeometry x="105" y="30" width="640" height="50" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
